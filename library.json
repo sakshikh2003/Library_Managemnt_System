@@ -1,0 +1,44 @@
+{
+    "books": [
+        {
+            "book_id": "B-H0EB4",
+            "title": "hopeless",
+            "author": "colleen hoover",
+            "total_copies": 10,
+            "available_copies": 10,
+            "added_on": "28-11-2025 15:22:05"
+        },
+        {
+            "book_id": "B-F4POL",
+            "title": "loosing hope",
+            "author": "colleen hoover",
+            "total_copies": 50,
+            "available_copies": 50,
+            "added_on": "28-11-2025 15:23:47"
+        },
+        {
+            "book_id": "B-FZ1OZ",
+            "title": "the perfect us",
+            "author": "durjyott dutta",
+            "total_copies": 90,
+            "available_copies": 90,
+            "added_on": "28-11-2025 21:50:36"
+        },
+        {
+            "book_id": "B-3ABBM",
+            "title": "the perfect us",
+            "author": "durjyott dutta",
+            "total_copies": 90,
+            "available_copies": 90,
+            "added_on": "28-11-2025 21:50:38"
+        }
+    ],
+    "members": [
+        {
+            "id": "M-LW5HP",
+            "name": "sakshi",
+            "email": "sakshikh@gmail.com",
+            "borrowed": []
+        }
+    ]
+}
